@@ -1,4 +1,3 @@
-# Checklist for CVN operators
 This checklist is meant for supporting CVN operators to make sure their setup meets all requirements for save and permanent operation.
 
 - [ ] My system runs a recent version of a linux distribution and its packages are all up to date
