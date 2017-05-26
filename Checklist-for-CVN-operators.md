@@ -1,4 +1,4 @@
-This checklist is meant for supporting CVN operators to make sure their setup meets all requirements for save and permanent operation.
+This checklist is meant for supporting CVN operators to make sure their setup meets all requirements for safe and permanent operation.
 
 - [ ] My system runs a recent version of a linux distribution and its packages are all up to date
 - [ ] My system provides enough resources (RAM/CPU) to process transactions and blocks and to quickly serve blocks to other peers
