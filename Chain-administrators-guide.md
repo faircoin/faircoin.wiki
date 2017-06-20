@@ -29,15 +29,15 @@ These are all the possible tasks chain admins can perform:
 3. Admins receive the task from the Telegram channel. They agree on the piece of data that needs to be signed.
 4. Open the Debug console 
 5. Login to Fasito by issuing the following command:  
-`chainadminlogin fasito 123456` but replace __123456__ with you own PIN code.
+`fasitologin fasito 123456` but replace __123456__ with you own PIN code.
 6. After the next block has been created on the network send the admin nonce to the network by issuing:  
-`chainadminnonce`
+`fasitononce`
 7. Depending on the task enter the specific command, like:  
 `addcvn 0x12345678 042055555555555` This command will return a **hash**.
 8. Now sign and send this hash, like this:  
-`chainadminsign a907954dc9f48a09757e2dcf62b7af1bd31097635d45596434b6d700e4756eb4`
+`fasitosign a907954dc9f48a09757e2dcf62b7af1bd31097635d45596434b6d700e4756eb4`
 9. One admin must now send the multi-signed request to the CVNs by issuing the command from **step 7** again
-10. Finally log out from Fasito: `chainadminlogout`
+10. Finally log out from Fasito: `fasitologout`
 11. Fasito can now safely be removed from the port
 
 ## Examples of task commands
