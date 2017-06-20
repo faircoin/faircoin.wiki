@@ -14,6 +14,10 @@ Chain admins need the following hard- and software to execute their tasks.
 * An up-to-date Linux operating system.
 * The latest FairCoin Core wallet software available [here](https://download.faircoin.world/)
 
+### System preparation
+* Add the user that runs the wallet to the system group **dialout**  
+Like this: `sudo usermod -a -G dialout UserName` (replace UserName with your real user name)
+
 ## Task list
 These are all the possible tasks chain admins can perform:
 * change dynamic chain parameters, like block spacing, transaction fee, etc...
