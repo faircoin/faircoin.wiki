@@ -1,0 +1,61 @@
+# FAQ Migration from FairCoin1 to FairCoin2
+
+Note: whenever FairCoin is written in this document it always refers to the version 2. The version 1 will always be denoted as FairCoin1.
+
+## What is the difference between FairCoin version 1 and version 2?
+In contrast to FairCoin1 which implemented proof-of-stake (PoS) in the creation of new blocks, the new FairCoin software implements the innovative proof-of-cooperation (PoC) algorithm. The FairCoin code base was forked from the Bitcoin v0.12 code base in March 2016, and the PoC algorithm was implemented on this. This new PoC algorithm is based on a group of authenticated nodes called 'Cooperatively Validated Nodes' (CVNs). These nodes cooperate together to co-sign and validate each new block in the chain. There is no competitive mining or minting going on anymore. Blocks are created at agreed intervals (initially every 3 minutes). Block-creation is effortless and does not waste energy or computing resources. More information about proof-of-cooperation can be found in this document: https://github.com/faircoin/faircoin/blob/master/doc/on-proof-of-cooperation.md.
+
+FairCoin1 and the new FairCoin blockchain have nothing in common other than the balance of the addresses.
+
+In contrast to PoS/PoW coins, in the FairCoin blockchain the money supply is *constant*. No new coins will be created. The block reward (coinbase transaction) only contains the transaction fees. 
+
+## When will the FairCoin2 blockchain start and when will the old one end?
+On the 18th of July 2017 at 08:00 GMT the new blockchain will be started and prepared for use, without any coin supply. The FairCoin1 chain will continue as normal, and will remain valid until 15:00 GMT. The first block to be created immediately after 15:00 GMT will mark the end of the FairCoin1 blockchain. This will be the last valid block from the old chain.
+
+## How are the coins moved to the new blockchain?
+The last FairCoin1 block defines the final coin supply. The FairCoin chain administrators will then create the final amount of coins in the new chain by co-signing a special coin supply message which is saved in the blockchain. This administrative procedure can take place just once. No further coins can be added to the blockchain in addition to this initial coin supply. We then take a snapshot of all balances at the final block height in the FairCoin1 blockchain and create corresponding transactions in the new FairCoin blockchain, thereby re-distributing all of the coins in a 1:1 manner.
+
+## What happens to existing transaction IDs and block hashes?
+Transaction and block hashes created in the FairCoin1 blockchain can not be found in the new one and thus are invalid there.
+
+## How are the transaction fees calculated?
+In contrast to other crypto currencies the transaction fee in FairCoin is mandatory and is set to a certain value that applies to every transaction. Thus there is no fee market. The fee rate is fixed but can be dynamically adjusted by the chain administrators to fit the current value of FairCoin. The current *fee rate* (meaning the fee per 1000 bytes) can be retrieved from the wallet by issuing the following RPC command: `estimatefee 0`
+
+The absolute fee that needs to be paid for a transaction depends on its size.
+
+As an example: Say you have a transaction of the size of 226 bytes and a current fee *rate* of 0.01 FAIR the absolute fee would be calculated like this:  
+226 / 1000 * 0.01 which gives us 0.00226 FAIR.
+
+## When will the balances be available in the new blockchain?
+The re-distribution transactions are created on the 18th of July shortly after 15:00 GMT. The exact time depends on when the next block after 15:00 GMT is created on the FairCoin1 blockchain.
+
+## Will there be any differences in the balances?
+No, we create a 1:1 copy of all balances (at the final block height).
+
+## Will my addresses and private keys still be valid on the new blockchain?
+Yes, you can continue to receive coins on your old addresses and send funds you have received on the old blockchain.
+
+## Where can I find the source code of FairCoin?
+FairCoin is open source software and licensed under the MIT license. The sources are published here: https://github.com/faircoin/faircoin.git
+
+## Where can I find the official block explorer?
+It's located here: https://chain.fair.to/
+
+## Are there official binary releases available?
+Yes, pre-built binaries will be made available here by the core developer: https://download.faircoin.world/
+
+## Who can I contact if I have further questions?
+You can ask here on Telegram: https://t.me/joinchat/AAAAAAaikf1QW0Lsw6c8Gg  
+Email address: support@fair-coin.org  
+
+## Did the default data directory change?
+Yes it did.
+* on Linux it changed from `~./FairCoin` to  
+`~/.faircoin2`
+* on Mac OS X it changed from `~/Library/Application Support/FairCoin` to  
+`~/Library/Application Support/faircoin2`
+* on Windows it changed from `C:\Users\Username\AppData\Roaming\FairCoin` to  
+`C:\Users\Username\AppData\Roaming\faircoin2`
+
+## How do I migrate/upgrade the FairCoin Core wallet?
+You can compile FairCoin from source or use the binaries provided by the development team. When you start the new wallet it first searches for a wallet.dat file in the default directory. If it doesn't find it it then looks in the **old** FairCoin1 data directory. If there is a wallet.dat in the FairCoin1 default location it is copied over to the new default location and converted into a new wallet.dat file for FairCoin version 2. During this conversion process all wallet transactions are striped but the rest of the information is preserved. **Please make sure you use the same version of libdb for both wallets**
