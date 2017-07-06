@@ -32,6 +32,12 @@ The re-distribution transactions are created on the 18th of July shortly after 1
 ## Will there be any differences in the balances?
 No, we create a 1:1 copy of all balances (at the final block height).
 
+## Did the number digits after the comma change?
+Yes, FairCoin1 used to have 6 digits after the comma e.g. `1.123456 FAIR`. The new FairCoin version now uses **8 digits** after the comma e.g. `1.12345678 FAIR`.
+
+## Did the currency symbol change?
+No, it is still the same: **FAIR**
+
 ## Will my addresses and private keys still be valid on the new blockchain?
 Yes, you can continue to receive coins on your old addresses and send funds you have received on the old blockchain.
 
@@ -58,4 +64,4 @@ Yes it did.
 `C:\Users\Username\AppData\Roaming\faircoin2`
 
 ## How do I migrate/upgrade the FairCoin Core wallet?
-You can compile FairCoin from source or use the binaries provided by the development team. When you start the new wallet it first searches for a wallet.dat file in the default directory. If it doesn't find it it then looks in the **old** FairCoin1 data directory. If there is a wallet.dat in the FairCoin1 default location it is copied over to the new default location and converted into a new wallet.dat file for FairCoin version 2. During this conversion process all wallet transactions are striped but the rest of the information is preserved. **Please make sure you use the same version of libdb for both wallets**
+You can compile FairCoin from source or use the binaries provided by the development team. When you start the new wallet it first searches for a wallet.dat file in the default directory. If it doesn't find it it then looks in the **old** FairCoin1 data directory. If there is a wallet.dat in the FairCoin1 default location it is copied over to the new default location and converted into a new wallet.dat file for FairCoin version 2. During this conversion process all wallet transactions are striped but the rest of the information is preserved. **Please make sure you use the same version of libdb for both wallets.**
