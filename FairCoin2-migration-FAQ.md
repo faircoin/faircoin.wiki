@@ -32,7 +32,7 @@ The re-distribution transactions are created on the 18th of July shortly after 1
 ## Will there be any differences in the balances?
 No, we create a 1:1 copy of all balances (at the final block height).
 
-## Did the number digits after the comma change?
+## Did the number of digits after the comma change?
 Yes, FairCoin1 used to have 6 digits after the comma e.g. `1.123456 FAIR`. The new FairCoin version now uses **8 digits** after the comma e.g. `1.12345678 FAIR`.
 
 ## Did the currency symbol change?
