@@ -7,7 +7,9 @@ This checklist is meant for supporting CVN operators to make sure their setup me
 - [ ] I use a wired internet connection
 - [ ] I have physical access to the system and Fasito is plugged in to a USB port
 - [ ] I have placed the system in a safe location with stable (wired) internet and power connection
-- [ ] My system has enough space available to store the whole blockchain
+- [ ] My system has enough hard drive space available to store the whole blockchain
 - [ ] TCP port 40404 of the system is open and reachable from the internet
 - [ ] I have instructed a trustworthy person to take care of the system in case I'm unavailable
 - [ ] If I live in an area with frequent power outages I've set up a UPS and connected the internet modem/router as well as the system to it
+- [ ] I do not run the wallet as the root user
+
