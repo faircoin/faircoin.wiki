@@ -27,7 +27,7 @@ As an example: Say you have a transaction of the size of 226 bytes and a current
 226 / 1000 * 0.01 which gives us 0.00226 FAIR.
 
 ## When will the balances be available in the new blockchain?
-The re-distribution transactions are created on the 18th of July shortly after 15:00 GMT. The exact time depends on when the next block after 15:00 GMT is created on the FairCoin1 blockchain.
+The re-distribution transactions are created on the 18th of July shortly after 16:00 GMT. The exact time depends on when the next block after 15:00 GMT was created on the FairCoin1 blockchain. The coin supply transaction needs 1 hour to mature.
 
 ## Will there be any differences in the balances?
 No, we create a 1:1 copy of all balances (at the final block height).
