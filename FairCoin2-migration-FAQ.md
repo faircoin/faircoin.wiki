@@ -51,7 +51,7 @@ It's located here: https://chain.fair.to/
 Yes, pre-built binaries will be made available here by the core developer: https://download.faircoin.world/
 
 ## Who can I contact if I have further questions?
-You can ask here on Telegram: https://t.me/joinchat/AAAAAAaikf1QW0Lsw6c8Gg  
+You can read or ask in the FairCoin development group https://fairchat.net/channel/faircoin-development (mirrored on Telegram: https://t.me/joinchat/AAAAAAaikf1QW0Lsw6c8Gg ) 
 Email address: support@fair-coin.org  
 
 ## Did the default data directory change?
