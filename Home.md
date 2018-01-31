@@ -3,3 +3,4 @@
 [[Checklist for CVN operators]]  
 [[Chain administrators guide]]  
 [[FairCoin2 migration FAQ]]  
+[[FairCoin developer notes]]
