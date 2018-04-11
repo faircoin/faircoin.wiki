@@ -1,4 +1,4 @@
-This document summarizes the technical parameters of the FairCoin protocol. The source code of the official core client is available here: https://github.com/faircoin/faircoin2
+This document summarizes the technical parameters of the FairCoin protocol. The source code of the official core client is available here: https://github.com/faircoin/faircoin.git
 
 ## Mainnet parameters:
 
