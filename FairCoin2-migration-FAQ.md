@@ -13,7 +13,7 @@ In contrast to PoS/PoW coins, in the FairCoin blockchain the money supply is *co
 On the 18th of July 2017 at 08:00 GMT the new blockchain has been started and prepared for use, without any coin supply. The FairCoin1 chain continued as normal, and remained valid until 15:00 GMT. The first block created immediately after 15:00 GMT marked the end of the FairCoin1 blockchain. This was the last valid block from the old chain.
 
 ## How were the coins moved to the new blockchain?
-The last FairCoin1 block defines the final coin supply. The FairCoin chain administrators then created the final amount of coins in the new chain by co-signing a special coin supply message which is saved in the blockchain. This administrative procedure can take place just once. No further coins can be added to the blockchain in addition to this initial coin supply. We then took a snapshot of all balances at the final block height in the FairCoin1 blockchain and created the corresponding transactions in the new FairCoin blockchain, thereby re-distributing all of the coins in a 1:1 manner.
+The last FairCoin1 block defined the final coin supply. The FairCoin chain administrators then created the final amount of coins in the new chain by co-signing a special coin supply message which is saved in the blockchain. This administrative procedure can take place just once. No further coins can be added to the blockchain in addition to this initial coin supply. We then took a snapshot of all balances at the final block height in the FairCoin1 blockchain and created the corresponding transactions in the new FairCoin blockchain, thereby re-distributing all of the coins in a 1:1 manner.
 
 ## What happens to old FariCoin1 transaction IDs and block hashes?
 Transaction and block hashes created in the FairCoin1 blockchain can not be found in the new one and thus are invalid there.
@@ -29,7 +29,7 @@ As an example: Say you have a transaction of the size of 226 bytes and a current
 ## When were the balances available in the new blockchain?
 The re-distribution transactions were created on the 18th of July at 16:00 GMT in block [160](https://chain.fair.to/block?block=160). The exact time was dependant on when the next block after 15:00 GMT was created on the FairCoin1 blockchain. The coin supply transaction needs 1 hour to mature.
 
-## Were there be any differences in the balances?
+## Were there any differences in the balances?
 No, we created a 1:1 copy of all balances (at the final block height).
 
 ## Did the number of digits after the comma change?
