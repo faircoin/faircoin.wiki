@@ -9,13 +9,13 @@ FairCoin1 and the new FairCoin blockchain have nothing in common other than the 
 
 In contrast to PoS/PoW coins, in the FairCoin blockchain the money supply is *constant*. No new coins will be created. The block reward (coinbase transaction) only contains the transaction fees. 
 
-## When will the FairCoin2 blockchain start and when will the old one end?
-On the 18th of July 2017 at 08:00 GMT the new blockchain will be started and prepared for use, without any coin supply. The FairCoin1 chain will continue as normal, and will remain valid until 15:00 GMT. The first block to be created immediately after 15:00 GMT will mark the end of the FairCoin1 blockchain. This will be the last valid block from the old chain.
+## When did the FairCoin2 blockchain start and when did the old one end?
+On the 18th of July 2017 at 08:00 GMT the new blockchain has been started and prepared for use, without any coin supply. The FairCoin1 chain continued as normal, and remained valid until 15:00 GMT. The first block created immediately after 15:00 GMT marked the end of the FairCoin1 blockchain. This was the last valid block from the old chain.
 
-## How are the coins moved to the new blockchain?
-The last FairCoin1 block defines the final coin supply. The FairCoin chain administrators will then create the final amount of coins in the new chain by co-signing a special coin supply message which is saved in the blockchain. This administrative procedure can take place just once. No further coins can be added to the blockchain in addition to this initial coin supply. We then take a snapshot of all balances at the final block height in the FairCoin1 blockchain and create corresponding transactions in the new FairCoin blockchain, thereby re-distributing all of the coins in a 1:1 manner.
+## How were the coins moved to the new blockchain?
+The last FairCoin1 block defines the final coin supply. The FairCoin chain administrators then created the final amount of coins in the new chain by co-signing a special coin supply message which is saved in the blockchain. This administrative procedure can take place just once. No further coins can be added to the blockchain in addition to this initial coin supply. We then took a snapshot of all balances at the final block height in the FairCoin1 blockchain and created the corresponding transactions in the new FairCoin blockchain, thereby re-distributing all of the coins in a 1:1 manner.
 
-## What happens to existing transaction IDs and block hashes?
+## What happens to old FariCoin1 transaction IDs and block hashes?
 Transaction and block hashes created in the FairCoin1 blockchain can not be found in the new one and thus are invalid there.
 
 ## How are the transaction fees calculated?
@@ -26,11 +26,11 @@ The absolute fee that needs to be paid for a transaction depends on its size.
 As an example: Say you have a transaction of the size of 226 bytes and a current fee *rate* of 0.01 FAIR the absolute fee would be calculated like this:  
 226 / 1000 * 0.01 which gives us 0.00226 FAIR.
 
-## When will the balances be available in the new blockchain?
-The re-distribution transactions are created on the 18th of July shortly after 16:00 GMT. The exact time depends on when the next block after 15:00 GMT was created on the FairCoin1 blockchain. The coin supply transaction needs 1 hour to mature.
+## When were the balances available in the new blockchain?
+The re-distribution transactions were created on the 18th of July at 16:00 GMT in block [160](https://chain.fair.to/block?block=160). The exact time was dependant on when the next block after 15:00 GMT was created on the FairCoin1 blockchain. The coin supply transaction needs 1 hour to mature.
 
-## Will there be any differences in the balances?
-No, we create a 1:1 copy of all balances (at the final block height).
+## Were there be any differences in the balances?
+No, we created a 1:1 copy of all balances (at the final block height).
 
 ## Did the number of digits after the comma change?
 Yes, FairCoin1 used to have 6 digits after the comma e.g. `1.123456 FAIR`. The new FairCoin version now uses **8 digits** after the comma e.g. `1.12345678 FAIR`.
@@ -48,7 +48,7 @@ FairCoin is open source software and licensed under the MIT license. The sources
 It's located here: https://chain.fair.to/
 
 ## Are there official binary releases available?
-Yes, pre-built binaries will be made available here by the core developer: https://download.faircoin.world/
+Yes, pre-built binaries are made available here by the core developer: https://download.faircoin.world/
 
 ## Who can I contact if I have further questions?
 You can read or ask in the FairCoin development group https://fairchat.net/channel/faircoin-development (mirrored on Telegram: https://t.me/joinchat/AAAAAAaikf1QW0Lsw6c8Gg ) 
@@ -64,4 +64,4 @@ Yes it did.
 `C:\Users\Username\AppData\Roaming\faircoin2`
 
 ## How do I migrate/upgrade the FairCoin Core wallet?
-You can compile FairCoin from source or use the binaries provided by the development team. When you start the new wallet it first searches for a wallet.dat file in the default directory. If it doesn't find it it then looks in the **old** FairCoin1 data directory. If there is a wallet.dat in the FairCoin1 default location it is copied over to the new default location and converted into a new wallet.dat file for FairCoin version 2. During this conversion process all wallet transactions are stripped but the rest of the information is preserved. **Please make sure you use the same version of libdb for both wallets.**
+You can compile FairCoin from source or use the binaries provided by the development team. When you start the new wallet it first searches for a wallet.dat file in the default directory. If it doesn't find one it searches the **old** FairCoin1 data directory. If there is a wallet.dat in the FairCoin1 default location it is copied over to the new default location and converted into a new wallet.dat file for FairCoin version 2. During this conversion process all wallet transactions are stripped but the rest of the information is preserved. **Please make sure you use the same version of libdb for both wallet versions.**
