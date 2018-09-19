@@ -12,5 +12,5 @@ This checklist is meant for supporting CVN operators to make sure their setup me
 - [ ] I have instructed a trustworthy person to take care of the system in case I'm unavailable
 - [ ] If I live in an area with frequent power outages I've set up a UPS and connected the internet modem/router as well as the system to it
 - [ ] I do not run the wallet as the root user
-- [ ] If I know there will be an outage which brings my CVN offline I inform the group of operators about the predicted time and duration
-- [ ] If I notice my CVN is not working I inform the group of operators and give as much information about the incident as possible as well as an estimation about when the problem will have been fixed
+- [ ] If I know there will be an outage which brings my CVN offline I will inform the group of operators about the predicted time and duration
+- [ ] If I notice my CVN is not working I will inform the group of operators and give as much information about the incident as possible as well as an estimation about when the problem will have been fixed
